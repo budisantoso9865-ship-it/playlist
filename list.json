@@ -1,676 +1,2540 @@
 {
   "Songs": [
     {
-      "Title": "DJ All In For You",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://94965750398743",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Diriku Ini Bukan Pembalap MotoGP",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://121829716878944",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Lintang Ati",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://119550982556978",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Ego",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://80530397991315",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Sebatas Teman",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://110045620145982",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Aku Bukan Bonekamu",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://113669992857892",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Angin Dalu",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://92821519235391",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Lamunan",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://104938078683210",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Banyu Surgo NdX Aka",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://112676726801087",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Perlahang Guyon Waton",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://107398867421771",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Tresni Tekan M4t1",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://119279947965963",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Nemoe",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://123371665778529",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ HTS",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://134902826999768",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Tamu Undangan",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://106756493282992",
-      "Speed": 1
-    },
-    {
-      "Title": "Sounova Music Cinta Koplo",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://79028737615820",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Sebatas Friendly",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://89986429891335",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Lestari",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://134499527528467",
-      "Speed": 1
-    },
-    {
-      "Title": "Putus Atau Terus",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://115309195173064",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Menteri Durmagati",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://128465357274965",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Ayang Ayang",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://109187739227364",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Taman Jurug",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://86662445466463",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Rungkad",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://111239659575535",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Los Dol",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://110822619934496",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Denok",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://88836000701051",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Kisinan 2",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://131039087075965",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Kebacut Nyaman",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://134138717817795",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Tunggal Eka",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://96385344673978",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Negoro Angin",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://87629956531782",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Cinta Tak Terpisahkan",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://10181193364764",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Bojo Simpenan",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://73151565931816",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Pujaning Sih",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://96459362672540",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Kawin Kontrak",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://124799851641379",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Remukan Ati",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://84402406619916",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Gang Dolly",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://124757864418582",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Suket Teki",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://76872940130990",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Prau Layar",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://93737072858856",
-      "Speed": 1
-    },
-    {
-      "Title": "DJ Tewas Tertimbun Masa Lalu NdX Aka",
-      "Artist": "DJ Jawa",
-      "Genre": "DJ Jawa",
-      "ImageId": "",
-      "SoundId": "rbxassetid://115314108347475",
-      "Speed": 1
-    },
-    {
-      "Title": "Mahalini Sial",
-      "Artist": "Crayonn",
-      "Genre": "RnB",
-      "ImageId": "",
-      "SoundId": "rbxassetid://90166430558578",
-      "Speed": 1.0
-    },
-    {
-      "Title": "Menghapus Jejakmu",
-      "Artist": "Crayonn",
-      "Genre": "RnB",
-      "ImageId": "",
-      "SoundId": "rbxassetid://127743325474209",
+      "Title": "GREAT EXPECTATION BB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://91421344887225",
       "Speed": 0.43
     },
     {
-      "Title": "MIXTAPE1",
-      "Artist": "Crayonn",
-      "Genre": "RnB",
-      "ImageId": "",
-      "SoundId": "rbxassetid://122089971196925",
+      "Title": "PARADISE BLB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://136107600278988",
       "Speed": 0.43
     },
     {
-      "Title": "MIXTAPE2",
-      "Artist": "Crayonn",
-      "Genre": "RnB",
-      "ImageId": "",
-      "SoundId": "rbxassetid://99168299953061",
+      "Title": "ARE YOU WITH ME BB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://122582793902073",
       "Speed": 0.43
     },
     {
-      "Title": "MIXTAPE3",
-      "Artist": "Crayonn",
-      "Genre": "RnB",
-      "ImageId": "",
-      "SoundId": "rbxassetid://139358139938358",
+      "Title": "SELAMAT MALAM DUNIA BB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://83333183690446",
       "Speed": 0.43
     },
     {
-      "Title": "MIXTAPE4",
-      "Artist": "Crayonn",
-      "Genre": "RnB",
-      "ImageId": "",
-      "SoundId": "rbxassetid://88153354142218",
+      "Title": "JHO - BY YOUR SIDE BB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://110045669830376",
       "Speed": 0.43
     },
     {
-      "Title": "MIXTAPE5",
-      "Artist": "Crayonn",
-      "Genre": "RnB",
-      "ImageId": "",
-      "SoundId": "rbxassetid://77085664543035",
+      "Title": "LIVIN' LA VIDA LOCA X THE MIDDLE BB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://128386533256094",
       "Speed": 0.43
     },
     {
-      "Title": "MIXTAPE6",
-      "Artist": "Crayonn",
-      "Genre": "RnB",
-      "ImageId": "",
-      "SoundId": "rbxassetid://88620202475476",
+      "Title": "BEAUTY AND A BEAT BB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://100242582774316",
       "Speed": 0.43
     },
     {
-      "Title": "MIXTAPE7",
-      "Artist": "Crayonn",
-      "Genre": "RnB",
-      "ImageId": "",
-      "SoundId": "rbxassetid://78012051190478",
-      "Speed": 0.47
+      "Title": "JANDA BODONG BB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://91699051113507",
+      "Speed": 0.43
     },
     {
-      "Title": "MIXTAPE8",
-      "Artist": "Crayonn",
-      "Genre": "RnB",
-      "ImageId": "",
-      "SoundId": "rbxassetid://110116480675064",
-      "Speed": 0.4
+      "Title": "SANAM BBHC",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://123413989808546",
+      "Speed": 0.43
     },
     {
-      "Title": "MIXTAPE9",
-      "Artist": "Crayonn",
-      "Genre": "RnB",
-      "ImageId": "",
-      "SoundId": "rbxassetid://105955378609525",
-      "Speed": 0.47
+      "Title": "TERI MERI BBHC",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://95822805125035",
+      "Speed": 0.43
     },
     {
-      "Title": "MIXTAPE10",
-      "Artist": "Crayonn",
-      "Genre": "RnB",
-      "ImageId": "",
-      "SoundId": "rbxassetid://76744847908761",
-      "Speed": 0.46
+      "Title": "DJ MAROON 5 - ANIMALS BBHC",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://116810711370074",
+      "Speed": 0.43
     },
     {
-      "Title": "MIXTAPE11",
-      "Artist": "Crayonn",
-      "Genre": "RnB",
-      "ImageId": "",
-      "SoundId": "rbxassetid://83214971869344",
-      "Speed": 0.46
+      "Title": "IS IT YOU X FALLS X BE AS ONE BKB STADIUM",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://72899324552311",
+      "Speed": 0.43
     },
     {
-      "Title": "MIXTAPE12",
-      "Artist": "Crayonn",
-      "Genre": "RnB",
-      "ImageId": "",
-      "SoundId": "rbxassetid://123419649121663",
-      "Speed": 0.46
+      "Title": "YOU LOVED ME BKB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://80143524561569",
+      "Speed": 0.43
     },
     {
-      "Title": "MIXTAPE13",
-      "Artist": "Crayonn",
-      "Genre": "RnB",
-      "ImageId": "",
-      "SoundId": "rbxassetid://135678662185005",
-      "Speed": 0.4
+      "Title": "FREAKS TIME BKB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://138151474775532",
+      "Speed": 0.43
     },
     {
-      "Title": "MIXTAPE14",
-      "Artist": "Crayonn",
-      "Genre": "RnB",
-      "ImageId": "",
-      "SoundId": "rbxassetid://116658881591582",
-      "Speed": 0.4
+      "Title": "TRYING TOO HARD BKB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://81033705559039",
+      "Speed": 0.43
     },
     {
-      "Title": "FUNKOT CASABLANCA",
-      "Artist": "Funkot",
-      "Genre": "Funkot",
-      "ImageId": "",
-      "SoundId": "rbxassetid://130966153638177",
-      "Speed": 1
+      "Title": "STILL LOVING YOU BKB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://106711312185206",
+      "Speed": 0.43
     },
     {
-      "Title": "FUNKOT DENAI NAN JAUH",
-      "Artist": "Funkot",
-      "Genre": "Funkot",
-      "ImageId": "",
-      "SoundId": "rbxassetid://137443168209674",
-      "Speed": 1
+      "Title": "DON'T LET ME DOWN BKB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://93322208543319",
+      "Speed": 0.43
     },
     {
-      "Title": "FUNKOT SPECIAL ANAK MAMA GALAU",
-      "Artist": "Funkot",
-      "Genre": "Funkot",
-      "ImageId": "",
-      "SoundId": "rbxassetid://122125979960266",
-      "Speed": 1
+      "Title": "TRAINING SEASON BKB TURBO X BLB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://124727535692588",
+      "Speed": 0.43
     },
     {
-      "Title": "FUNKOT GARAM CINA",
-      "Artist": "Funkot",
-      "Genre": "Funkot",
-      "ImageId": "",
-      "SoundId": "rbxassetid://132177724439913",
-      "Speed": 1
+      "Title": "TERPUKAU BKB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://122684167364652",
+      "Speed": 0.43
     },
     {
-      "Title": "FUNKOT SAYANG",
-      "Artist": "Funkot",
-      "Genre": "Funkot",
-      "ImageId": "",
-      "SoundId": "rbxassetid://91352033502892",
-      "Speed": 1
+      "Title": "MENGENANGMU BKB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://116405126978637",
+      "Speed": 0.43
     },
     {
-      "Title": "FUNKOT TAKKAN PISAH",
-      "Artist": "Funkot",
-      "Genre": "Funkot",
-      "ImageId": "",
-      "SoundId": "rbxassetid://93542018348134",
-      "Speed": 1
+      "Title": "MASIH MENCINTAINYA BKB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://95749236162733",
+      "Speed": 0.43
     },
     {
-      "Title": "FUNKOT CINTA TERBAIK",
-      "Artist": "Funkot",
-      "Genre": "Funkot",
-      "ImageId": "",
-      "SoundId": "rbxassetid://82305645210713",
-      "Speed": 1
+      "Title": "AKU BUKAN UNTUKMU BKB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://115679993710363",
+      "Speed": 0.43
     },
     {
-      "Title": "FUNKOT PURNAMA MERINDU",
-      "Artist": "Funkot",
-      "Genre": "Funkot",
-      "ImageId": "",
-      "SoundId": "rbxassetid://91166732096407",
-      "Speed": 1
+      "Title": "DIA MASA LALUMU BKB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://117408513982182",
+      "Speed": 0.43
     },
     {
-      "Title": "FUNKOT TENTANG RASA",
-      "Artist": "Funkot",
-      "Genre": "Funkot",
-      "ImageId": "",
-      "SoundId": "rbxassetid://116449829329460",
-      "Speed": 1
+      "Title": "BOHONGI HATI BKB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://75394977753151",
+      "Speed": 0.43
     },
     {
-      "Title": "FUNKOT TERBANG BERSAMAKU",
-      "Artist": "Funkot",
-      "Genre": "Funkot",
-      "ImageId": "",
-      "SoundId": "rbxassetid://113593815430396",
-      "Speed": 1
+      "Title": "TERTAWAN HATI BKB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://90909815181474",
+      "Speed": 0.43
     },
     {
-      "Title": "FUNKOT CINTA TERBAIK",
-      "Artist": "Funkot",
-      "Genre": "Funkot",
-      "ImageId": "",
-      "SoundId": "rbxassetid://96851562121927",
-      "Speed": 1
+      "Title": "LAKSANA SURGAKU BKB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://127158662307726",
+      "Speed": 0.43
     },
     {
-      "Title": "FUNKOT ATAS NAMA",
-      "Artist": "Funkot",
-      "Genre": "Funkot",
-      "ImageId": "",
-      "SoundId": "rbxassetid://74967332727325",
-      "Speed": 1
+      "Title": "CUMA TEMEN BKB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://83215780117678",
+      "Speed": 0.43
     },
     {
-      "Title": "FUNKOT ISABELA",
-      "Artist": "Funkot",
-      "Genre": "Funkot",
-      "ImageId": "",
-      "SoundId": "rbxassetid://130520310900833",
-      "Speed": 1
+      "Title": "CINTA TERLARANG BKB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://99073411067334",
+      "Speed": 0.43
     },
     {
-      "Title": "FUNKOT BINTANG KEHIDUPAN",
-      "Artist": "Funkot",
-      "Genre": "Funkot",
-      "ImageId": "",
-      "SoundId": "rbxassetid://93774399557246",
-      "Speed": 1
+      "Title": "CINTAKU ISTIMEWA BKB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://133728212986450",
+      "Speed": 0.43
     },
     {
-      "Title": "FUNKOT JANGAN MALU BOY",
-      "Artist": "Funkot",
-      "Genre": "Funkot",
-      "ImageId": "",
-      "SoundId": "rbxassetid://99482927827992",
-      "Speed": 1
+      "Title": "PUT EM UP INDB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://122635508747697",
+      "Speed": 0.43
     },
     {
-      "Title": "FUNKOT ARTI CINTA",
-      "Artist": "Funkot",
-      "Genre": "Funkot",
-      "ImageId": "",
-      "SoundId": "rbxassetid://103997567827591",
-      "Speed": 1
+      "Title": "ANDALUCIA INDB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://135727421989557",
+      "Speed": 0.43
     },
     {
-      "Title": "FUNKOT CURI CURI PANDANG",
-      "Artist": "Funkot",
-      "Genre": "Funkot",
-      "ImageId": "",
-      "SoundId": "rbxassetid://123836903061684",
-      "Speed": 1
+      "Title": "PACKAGE COLLECTIVE INDB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://96567024033871",
+      "Speed": 0.43
     },
     {
-      "Title": "FUNKOT MUNGKIN",
-      "Artist": "Funkot",
-      "Genre": "Funkot",
-      "ImageId": "",
-      "SoundId": "rbxassetid://84974101677546",
-      "Speed": 1
+      "Title": "FLOYYMENOR, ANITTA, OZUNA - GATA ONLY",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://112966382193362",
+      "Speed": 0.43
     },
     {
-      "Title": "DISENCHANTED",
-      "Artist": "Alternative",
-      "Genre": "Rock",
-      "ImageId": "",
-      "SoundId": "rbxassetid://108246918880866",
+      "Title": "YOU'LL BE IN MY HEART INDB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://115117846724314",
+      "Speed": 0.43
+    },
+    {
+      "Title": "WHISNU SANTIKA - ALRIGHT INDB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://78761350691682",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MILKSHAKE INDB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://87885792021480",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MIBOSO INDB",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://91422116412127",
+      "Speed": 0.43
+    },
+    {
+      "Title": "CHARGER BAILE",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://113850666269502",
+      "Speed": 0.43
+    },
+    {
+      "Title": "NEW THANG THAI REMIX",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://123462690404562",
+      "Speed": 0.43
+    },
+    {
+      "Title": "SECONDHAND",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://105339071054232",
+      "Speed": 0.43
+    },
+    {
+      "Title": "CI JIU MEN HUI YI",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://112402610691494",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BTS - SWIM",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://78006220602093",
+      "Speed": 0.43
+    },
+    {
+      "Title": "SABI & MIA BOYKA - BARE MINIMUM",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://73515329265222",
+      "Speed": 0.43
+    },
+    {
+      "Title": "COM CABELO LOIRINHO",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://103839063594205",
+      "Speed": 0.43
+    },
+    {
+      "Title": "YOUNGOHM",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://105275998868713",
+      "Speed": 0.43
+    },
+    {
+      "Title": "NAMOY BUDAYA - NINA",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://70444579083582",
+      "Speed": 0.43
+    },
+    {
+      "Title": "UNIQE - GLAMOUR",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://123721389113925",
+      "Speed": 0.43
+    },
+    {
+      "Title": "JEALOUSY × KAKALIKA",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://82903662436572",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DANCE PE CHANCE X TUJH MEIN",
+      "Artist": "NEW SONG",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://128668456057478",
+      "Speed": 0.43
+    },
+    {
+      "Title": "AKU MAMA MUDA",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://94972800608177",
+      "Speed": 0.43
+    },
+    {
+      "Title": "CENTRAL CEE - LOADING",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://92129826126536",
+      "Speed": 0.43
+    },
+    {
+      "Title": "K3BI - DOA",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://136776365006133",
+      "Speed": 0.43
+    },
+    {
+      "Title": "KISSES BACK",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://105026439050295",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MIKE EMILIO & JAMES WILSON - HOSIER LANE",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://115186703283685",
+      "Speed": 0.43
+    },
+    {
+      "Title": "NEMZZZ - EVICTED",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://122758227698806",
+      "Speed": 0.43
+    },
+    {
+      "Title": "TEH HIJAU EDIT",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://127901129531876",
+      "Speed": 0.43
+    },
+    {
+      "Title": "TEK PALAT - TOMPEL IND",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://84899542561655",
+      "Speed": 0.43
+    },
+    {
+      "Title": "TIARA LINGGAR \"TETEG ATI\"",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://134764834132315",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MBAK BILLIE",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://108535886738077",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MAMA CITA",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://132402414967413",
+      "Speed": 0.43
+    },
+    {
+      "Title": "UN VERANO EN NUEVA YORK",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://92797746816509",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BOPE",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://76217462540433",
+      "Speed": 0.43
+    },
+    {
+      "Title": "SHE GOES BY",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://94134395184613",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BAILE TIMUR",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://132767665434928",
+      "Speed": 0.43
+    },
+    {
+      "Title": "SIX SEVEN",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://132174976024021",
+      "Speed": 0.43
+    },
+    {
+      "Title": "EMANG NYA SITU SIAPA",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://92638721115578",
+      "Speed": 0.43
+    },
+    {
+      "Title": "ANJAY",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://100489538229025",
+      "Speed": 0.43
+    },
+    {
+      "Title": "ROSES - TRIUM NOCTIS",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://92441143481513",
+      "Speed": 0.43
+    },
+    {
+      "Title": "5 AM",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://86063163522880",
       "Speed": 1.0
     },
     {
-      "Title": "DISENCHANTED 1",
-      "Artist": "Alternative",
-      "Genre": "Rock",
-      "ImageId": "",
-      "SoundId": "rbxassetid://136908000357597",
-      "Speed": 0.30
+      "Title": "BARANG ANTIK NIH BERKELAS",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://89918836790712",
+      "Speed": 0.43
     },
     {
-      "Title": "Sesi Potret",
-      "Artist": "Indie",
-      "Genre": "Pop",
-      "ImageId": "",
-      "SoundId": "rbxassetid://133920292116113",
+      "Title": "BEGGIN'",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://84139346438327",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BLACK EYED PEAS - SHAKE YA BOOM BOOM",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://91607855521002",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BOYFRIENDS",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://133154434188244",
       "Speed": 1.0
     },
     {
-      "Title": "Dirgahayu-Republik-Indonesia-yang-ke-81",
-      "Artist": "Nasional",
-      "Genre": "Traditional",
-      "ImageId": "",
-      "SoundId": "rbxassetid://74551203339614",
+      "Title": "BRUNO MARS - I JUST MIGHT",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://77743064601109",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BTS '2.0'",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://108169569470637",
+      "Speed": 0.43
+    },
+    {
+      "Title": "CHASE ATLANTIC - HEAVEN AND BACK",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://87781267421876",
+      "Speed": 0.43
+    },
+    {
+      "Title": "CHRIS BROWN - FT. TYGA X LIL WAYNE - LOYAL",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://91392438763587",
+      "Speed": 0.43
+    },
+    {
+      "Title": "COSELL - WE CALL IT THE SOUTH SIDE",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://127110662965684",
       "Speed": 1.0
     },
     {
-      "Title": "Ampar Ampar pisang",
-      "Artist": "Lagu Daerah",
-      "Genre": "Folk",
-      "ImageId": "",
-      "SoundId": "rbxassetid://115318754895071",
+      "Title": "DRAKE - GOD'S PLAN",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://107808578332844",
+      "Speed": 0.43
+    },
+    {
+      "Title": "HOW DEEP IS YOUR LOVE OR",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://127419448095992",
+      "Speed": 0.43
+    },
+    {
+      "Title": "JAE.T - HOLIDAY",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://83907538175171",
+      "Speed": 0.43
+    },
+    {
+      "Title": "JUSTIN BIEBER - HOLY",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://104222302416878",
+      "Speed": 0.43
+    },
+    {
+      "Title": "JUSTINE SKYE FT. TYGA - COLLIDE",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://80906718928181",
+      "Speed": 0.43
+    },
+    {
+      "Title": "KEHLANI - AFTER HOURS",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://90567042685052",
+      "Speed": 0.43
+    },
+    {
+      "Title": "KID INK - THAT'S ON YOU",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://105141399596090",
+      "Speed": 0.43
+    },
+    {
+      "Title": "LOTUS",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://127236350383610",
+      "Speed": 0.43
+    },
+    {
+      "Title": "SHE'S FROM LONDON",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://138418137881782",
+      "Speed": 0.43
+    },
+    {
+      "Title": "SZA - BMF",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://135676228631507",
+      "Speed": 0.43
+    },
+    {
+      "Title": "SZA - CRYBABY",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://135408382444937",
+      "Speed": 0.43
+    },
+    {
+      "Title": "TAYNA - SI AI",
+      "Artist": "BKB BARAT",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://117969296812772",
+      "Speed": 0.43
+    },
+    {
+      "Title": "JATUH CINTA X MY HEART",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://123202277071268",
+      "Speed": 0.43
+    },
+    {
+      "Title": "TOO SWEET",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://102986669159549",
+      "Speed": 0.43
+    },
+    {
+      "Title": "LOVE STORY",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://97244483410228",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MULTO X ABOUT YOU",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://132240614379892",
+      "Speed": 0.43
+    },
+    {
+      "Title": "NOCTIVM — LOUD SILENCE",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://127234456739035",
+      "Speed": 0.43
+    },
+    {
+      "Title": "JENA JENA JENA",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://73146511988632",
+      "Speed": 0.43
+    },
+    {
+      "Title": "INQUISITIVE - TIAO LOU JI",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://84921365813128",
+      "Speed": 0.43
+    },
+    {
+      "Title": "GALA GALA",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://114069147193213",
+      "Speed": 0.43
+    },
+    {
+      "Title": "HILANG KADANG KU TAK TENANG",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://115039484068149",
+      "Speed": 0.43
+    },
+    {
+      "Title": "SHE BUGGING X NEW JEANS",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://132946873228271",
+      "Speed": 0.43
+    },
+    {
+      "Title": "LET ME LOVE YOU X GATA ONLY",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://102462699394389",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MERCZZ - LOSING SLEEP",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://122417779515514",
+      "Speed": 0.43
+    },
+    {
+      "Title": "SAYKOJI - JOMBLO",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://124763043187608",
+      "Speed": 0.43
+    },
+    {
+      "Title": "EST CE QUE TU M'AIMES X STEREO LOVE",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://92277264495051",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MENINA DO JOB X VICIADA EM SENTAR",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://79146623273166",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DRACIN X JEALOUSY",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://122113403913595",
+      "Speed": 0.43
+    },
+    {
+      "Title": "LAST CHILD X FOR REVENGE -- DUKA X SERANA",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://130912655576795",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DUCKHEAD - MAUMERE DE PAULO",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://74876947341938",
+      "Speed": 0.43
+    },
+    {
+      "Title": "POJI VIDRADO",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://77557407156242",
+      "Speed": 0.43
+    },
+    {
+      "Title": "PLEN LEVEL 8",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://119555688651746",
+      "Speed": 0.43
+    },
+    {
+      "Title": "TIADA LAGI",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://106517187845717",
+      "Speed": 0.43
+    },
+    {
+      "Title": "NYANDA BERASA",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://100087672477692",
+      "Speed": 0.43
+    },
+    {
+      "Title": "KEWER KEWER X BABAD",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://115763542252680",
+      "Speed": 0.43
+    },
+    {
+      "Title": "5AM X JENA JENA",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://134046569227571",
+      "Speed": 0.43
+    },
+    {
+      "Title": "EE SAKADUNG",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://91621020800575",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MILL WEST - SUNRISE IS BEAUTIFUL REGGAE",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://70943131414160",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MULTO X WHERE WE ARE X MERINDUKANMU LAGI X JAKARTA HARI INI X SERANA",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://101132116553872",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BERETTA",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://71157889498671",
+      "Speed": 0.43
+    },
+    {
+      "Title": "NGORO ANGIN (EDIT)",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://122413439766283",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DJ JDM UBUR UBUR IKAN LELE 2025",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://132365954809487",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MALU MALU X SO ASU X CUMA SATU",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://83456356333454",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DJ JANGAN HILANGKAN DIA X TERLALU CINTA SLOWED",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://81301291146108",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DJ SEKUNTUM MAWAR MERAH ",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://113202021300241",
+      "Speed": 0.43
+    },
+    {
+      "Title": "CAKEDUP - MONEY IN DA BANK",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://81200116167615",
+      "Speed": 0.43
+    },
+    {
+      "Title": "JUSTIN TIMBERLAKE - GOOD FOOT",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://130347360621154",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DJ ANAK KAMPUNG",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://89034365300285",
+      "Speed": 0.43
+    },
+    {
+      "Title": "TEKOMLAKU - RAISO NGAPUSI 2",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://98110373214124",
+      "Speed": 0.43
+    },
+    {
+      "Title": "APA ARTINYA CINTA",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://113860648212581",
+      "Speed": 0.43
+    },
+    {
+      "Title": "HARLEM SHAKE",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://84248999705894",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DJ FOLLOW YOU",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://85506662694171",
+      "Speed": 0.43
+    },
+    {
+      "Title": "PORIS & OBYRINS - SIAPA TU SIAPA?",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://125436705965201",
+      "Speed": 0.43
+    },
+    {
+      "Title": "GILBERT - COLD COFFEE",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://90709878088179",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DJ AKU ANAK KAMPUNG KERJAKU KERJA MOTONG",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://89781610132440",
+      "Speed": 0.43
+    },
+    {
+      "Title": "GOYANG DUMANG X HOLD ON",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://135233944567513",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DJ GOYANG DUMANG X HOLD ON",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://75071729529145",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BINTANG LIMA",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://119019609356133",
+      "Speed": 0.43
+    },
+    {
+      "Title": "ALWAYS LOVING YOU STADIUM BREAKBEAT",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://96604125869435",
+      "Speed": 0.43
+    },
+    {
+      "Title": "KAKA MAIN SALAH X GIVE IT TO ME X TERUNTUK MIA",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://117046802571554",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DRIVE BKB",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://132321324403068",
+      "Speed": 0.43
+    },
+    {
+      "Title": "SAVE ME X YOU DON'T EVEN KNOW ME BKB",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://118734088495596",
+      "Speed": 0.43
+    },
+    {
+      "Title": "I NEED A DOCTOR X STILL THE SAME BKB",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://123369413453459",
+      "Speed": 0.43
+    },
+    {
+      "Title": "ORA URUS",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://126068676555375",
+      "Speed": 0.43
+    },
+    {
+      "Title": "PERFECT STRANGERS BKB",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://117882566068060",
+      "Speed": 0.43
+    },
+    {
+      "Title": "HOLD ON X THAT SHOULD BE ME BKB",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://71584177792422",
+      "Speed": 0.43
+    },
+    {
+      "Title": "ONE TIME - JUSTIN BIEBER BKB",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://120312828247783",
+      "Speed": 0.43
+    },
+    {
+      "Title": "SAY NO BKB",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://140025123603485",
+      "Speed": 0.43
+    },
+    {
+      "Title": "ADÉLA - AIN'T IN LA",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://93328756086612",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DJ HEY IM LOCO X BOMAYE BOOTLEG",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://76356711247174",
+      "Speed": 0.43
+    },
+    {
+      "Title": "CÉLINE DION — IMMORTALITY",
+      "Artist": "BKB INDONESIA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://80230408551447",
+      "Speed": 0.43
+    },
+    {
+      "Title": "YALLA HABIBI BKB",
+      "Artist": "BAILE FUNK",
+      "Genre": "Baile Funk",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://137975168179152",
+      "Speed": 0.43
+    },
+    {
+      "Title": "SOLEDAD BKB",
+      "Artist": "BAILE FUNK",
+      "Genre": "Baile Funk",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://111951997303572",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BIG BANG - BANG BANG BANG",
+      "Artist": "BAILE FUNK",
+      "Genre": "Baile Funk",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://91790143897833",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DOYA DOYAAH",
+      "Artist": "BAILE FUNK",
+      "Genre": "Baile Funk",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://104000904586150",
+      "Speed": 0.43
+    },
+    {
+      "Title": "CHICA LOCA",
+      "Artist": "BAILE FUNK",
+      "Genre": "Baile Funk",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://77598760461604",
+      "Speed": 0.43
+    },
+    {
+      "Title": "JAMAICAN BAMBAM INDB",
+      "Artist": "BAILE FUNK",
+      "Genre": "Baile Funk",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://90246903770692",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BAILANDO BKB",
+      "Artist": "BAILE FUNK",
+      "Genre": "Baile Funk",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://111731975540288",
+      "Speed": 0.43
+    },
+    {
+      "Title": "PLAT KT MIKA MIKA",
+      "Artist": "BAILE FUNK",
+      "Genre": "Baile Funk",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://84453015021661",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DJ HOLA CHIQUITITA X DALINDA X DANZA KUDURO",
+      "Artist": "BAILE FUNK",
+      "Genre": "Baile Funk",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://100538240388238",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BESO BESO AY MAMÍ",
+      "Artist": "BAILE FUNK",
+      "Genre": "Baile Funk",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://71638546766497",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MACARENA STADIUM BKB STADIUM",
+      "Artist": "BAILE FUNK",
+      "Genre": "Baile Funk",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://132428822134772",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DAI DAI BKB",
+      "Artist": "BAILE FUNK",
+      "Genre": "Baile Funk",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://117167447455767",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DANZA KONDURO BKB",
+      "Artist": "BAILE FUNK",
+      "Genre": "Baile Funk",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://77803490843410",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MORENA BKB",
+      "Artist": "BAILE FUNK",
+      "Genre": "Baile Funk",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://123414206627741",
+      "Speed": 0.43
+    },
+    {
+      "Title": "PICA PICA BKB",
+      "Artist": "BAILE FUNK",
+      "Genre": "Baile Funk",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://105203192688031",
+      "Speed": 0.43
+    },
+    {
+      "Title": "RUSSIAN R BKB",
+      "Artist": "BAILE FUNK",
+      "Genre": "Baile Funk",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://93083601917874",
       "Speed": 1.0
     },
     {
-      "Title": "COSELL TENDA BIRU REGGAE",
-      "Artist": "Cosell",
-      "Genre": "Reggae",
-      "ImageId": "",
-      "SoundId": "rbxassetid://88639976127109",
+      "Title": "STEPHANIE BKB",
+      "Artist": "BAILE FUNK",
+      "Genre": "Baile Funk",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://76933957575358",
+      "Speed": 0.43
+    },
+    {
+      "Title": "CELINE DION - IMMORTALITY",
+      "Artist": "EDM",
+      "Genre": "EDM",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://80230408551447",
+      "Speed": 0.43
+    },
+    {
+      "Title": "TOTO - LOREN",
+      "Artist": "EDM",
+      "Genre": "EDM",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://84991915952942",
+      "Speed": 0.43
+    },
+    {
+      "Title": "NAYKILLA, TENXI & JEMSII - KASIH ABA-ABA AMP",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://73397458783715",
+      "Speed": 0.43
+    },
+    {
+      "Title": "CINDAI AMP",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://108633272150235",
+      "Speed": 0.43
+    },
+    {
+      "Title": "ADERA - LEBIH INDAH AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://117878399829813",
+      "Speed": 0.43
+    },
+    {
+      "Title": "ANYA GERALDINE - JABLAI AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://107977844726395",
+      "Speed": 0.43
+    },
+    {
+      "Title": "ARIANA GRANDE - WE CAN'T BE FRIENDS AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://88665717656570",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BERNADYA - SATU BULAN AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://85955798127391",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BERNADYA - UNTUNGMYA, HIDUP HARUS TETAP BERJALAN AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://105970839824675",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BRUNO MARS - JUST THE WAY YOU ARE AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://106464062369940",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DANIEL CAESAR AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://100488325044450",
+      "Speed": 0.43
+    },
+    {
+      "Title": "FOURTWNTY - MANGU AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://124065699109911",
+      "Speed": 0.43
+    },
+    {
+      "Title": "GARAM & MADU AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://127213230456436",
+      "Speed": 0.43
+    },
+    {
+      "Title": "GLENN FREDLY - JANUARI AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://93696423761940",
+      "Speed": 0.43
+    },
+    {
+      "Title": "HARRY STYLES - AS IT WAS AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://80082129774118",
+      "Speed": 0.43
+    },
+    {
+      "Title": "HINDIA - SECUKUPNYA AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://100548461240571",
+      "Speed": 0.43
+    },
+    {
+      "Title": "INUL DARATISTA - MASA LALU AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://106731403675888",
+      "Speed": 0.43
+    },
+    {
+      "Title": "JAZ - DARI MATA AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://124112752851906",
+      "Speed": 0.43
+    },
+    {
+      "Title": "JUICY LUICY - LANTAS AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://94638733577312",
+      "Speed": 0.43
+    },
+    {
+      "Title": "JUICY LUICY - TAMPAR AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://128499007950279",
+      "Speed": 0.43
+    },
+    {
+      "Title": "JUSTINE SKYE - SIMMER X COLLIDE AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://94530058908909",
+      "Speed": 0.43
+    },
+    {
+      "Title": "KEYSHIA COLE - LOVE AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://80032005459498",
+      "Speed": 0.43
+    },
+    {
+      "Title": "LINA LADY GEBOY - JARANG PULANG AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://101908837112995",
+      "Speed": 0.43
+    },
+    {
+      "Title": "LOLITA - ALAY AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://72204918969108",
+      "Speed": 0.43
+    },
+    {
+      "Title": "M.E VOICES - INIKAH CINTA AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://76631731447589",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MARION JOLA - JANGAN AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://74214086304486",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MAUDY AYUNDA - TIBA-TIBA CINTA DATANG AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://133020551718051",
+      "Speed": 0.43
+    },
+    {
+      "Title": "NELLY - DILEMMA AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://93080589859495",
+      "Speed": 0.43
+    },
+    {
+      "Title": "PAMUNGKAS - MONOLOG AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://106197135561849",
+      "Speed": 0.43
+    },
+    {
+      "Title": "PERUNGGU - 33X AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://78800825076211",
+      "Speed": 0.43
+    },
+    {
+      "Title": "RAIM LAODE - KOMANG AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://132016307878303",
+      "Speed": 0.43
+    },
+    {
+      "Title": "REALITY CLUB - ANYTHING YOU WANT AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://84329796424552",
+      "Speed": 0.43
+    },
+    {
+      "Title": "RIZKY FEBIAN & ADRIAN KHALIF - ALAMAK AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://136282743432534",
+      "Speed": 0.43
+    },
+    {
+      "Title": "SITI NURHALIZA - CINDAI AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://111827661333080",
+      "Speed": 0.43
+    },
+    {
+      "Title": "TENXI, SUISEI & JEMSII - MEJIKUHIBINIU AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://124290284367023",
+      "Speed": 0.43
+    },
+    {
+      "Title": "THE WEEKND - STARBOY AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://137570042863733",
+      "Speed": 0.43
+    },
+    {
+      "Title": "TIARA EVE - VERSACE ON THE FLOOR AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://112203456479959",
+      "Speed": 0.43
+    },
+    {
+      "Title": "TINASHE - NASTY AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://88798373318641",
+      "Speed": 0.43
+    },
+    {
+      "Title": "TULUS - HATI - HATI DI JALAN AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://107840368183814",
+      "Speed": 0.43
+    },
+    {
+      "Title": "VA - FINE - AFRO HOUSE AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://82040795873225",
+      "Speed": 0.43
+    },
+    {
+      "Title": "VA - SIALAN X SESAAT KAU HADIR AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://92986383289431",
+      "Speed": 0.43
+    },
+    {
+      "Title": "VANNY VABIOLA / ANDRA AND THE BACKBONE - SEMPURNA AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://109951797726430",
+      "Speed": 0.43
+    },
+    {
+      "Title": "COSELL - I CAN'T FEEL MY FACE",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://83854026193310",
       "Speed": 1.0
     },
     {
-      "Title": "COSELL SATU HATI SAMPAI MATI REGGAE",
-      "Artist": "Cosell",
-      "Genre": "Reggae",
-      "ImageId": "",
-      "SoundId": "rbxassetid://109911861372749",
+      "Title": "BERHARAP TAK BERPISAH AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://112910172549501",
       "Speed": 1.0
     },
     {
-      "Title": "COSELL MUNGKIN REGGAE",
-      "Artist": "Cosell",
-      "Genre": "Reggae",
-      "ImageId": "",
-      "SoundId": "rbxassetid://98629863728827",
+      "Title": "BERNADYA - APA MUNGKIN",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://98903719512665",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BERNADYA - TERLINTAS AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://127644765515042",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BIRDS OF A FEATHER AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://77268357260737",
+      "Speed": 0.43
+    },
+    {
+      "Title": "CHRISYE - KALA CINTA MENGGODA",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://96614464412833",
+      "Speed": 0.43
+    },
+    {
+      "Title": "CUPID AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://124942226871438",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DIE WITH A SMILE AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://99171719498993",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DISKORIA - CHRISYE AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://118488158084578",
+      "Speed": 0.43
+    },
+    {
+      "Title": "FOLDED AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://72572005662807",
+      "Speed": 0.43
+    },
+    {
+      "Title": "GALA BUNGA AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://137319954173022",
       "Speed": 1.0
     },
     {
-      "Title": "COSELL MEMORI BERKASIH REGGAE",
-      "Artist": "Cosell",
-      "Genre": "Reggae",
-      "ImageId": "",
-      "SoundId": "rbxassetid://72844160115467",
+      "Title": "GERY GANY - SESAAT KAU HADIR AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://104502803360761",
+      "Speed": 0.43
+    },
+    {
+      "Title": "JUICY LUICY - SIALAN AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://104361848243337",
+      "Speed": 0.43
+    },
+    {
+      "Title": "JUSTIN BIEBER - HOLY AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://112296910971413",
+      "Speed": 0.43
+    },
+    {
+      "Title": "KOMANG AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://73506181974238",
       "Speed": 1.0
     },
     {
-      "Title": "COSELL KUTIMANG ADIKKU SAYANG REGGAE",
-      "Artist": "Cosell",
-      "Genre": "Reggae",
-      "ImageId": "",
-      "SoundId": "rbxassetid://75350606474106",
+      "Title": "LUSH LIFE AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://136377660770046",
+      "Speed": 0.43
+    },
+    {
+      "Title": "NADIN - BERTAUT AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://122621978403722",
+      "Speed": 0.43
+    },
+    {
+      "Title": "NGAPAIN REPOT AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://124878597696637",
+      "Speed": 0.43
+    },
+    {
+      "Title": "NUEVAYOL AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://102041371281291",
+      "Speed": 0.43
+    },
+    {
+      "Title": "ONE KISS AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://133609898377750",
+      "Speed": 0.43
+    },
+    {
+      "Title": "ORANG BARU LEBE GACOR AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://104000007259611",
+      "Speed": 0.43
+    },
+    {
+      "Title": "PICA PICA AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://80944362027695",
+      "Speed": 0.43
+    },
+    {
+      "Title": "SESUATU DI JOGJA AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://93231097958216",
       "Speed": 1.0
     },
     {
-      "Title": "COSELL KEHADIRANMU VAGETOZ REGGAE",
-      "Artist": "Vagetoz",
-      "Genre": "Reggae",
-      "ImageId": "",
-      "SoundId": "rbxassetid://101795771966532",
+      "Title": "SISITIPSI - ALKOHOL AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://107853042201817",
+      "Speed": 0.43
+    },
+    {
+      "Title": "STECU AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://120605638218105",
+      "Speed": 0.43
+    },
+    {
+      "Title": "SUNDAY SERVICE AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://80498760354128",
+      "Speed": 0.43
+    },
+    {
+      "Title": "UNAVAILABLE AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://104293675520584",
+      "Speed": 0.43
+    },
+    {
+      "Title": "YURA YUNITA FT. GLENN FREDLY - CINTA DAN RAHASIA AMAPIANO",
+      "Artist": "AMAPIANO",
+      "Genre": "Amapiano",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://115601717339114",
+      "Speed": 0.43
+    },
+    {
+      "Title": "NGORO ANGIN BKB",
+      "Artist": "BKB JAWA",
+      "Genre": "Breakbeat Jawa",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://111972342589047",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DUMES BKB",
+      "Artist": "BKB JAWA",
+      "Genre": "Breakbeat Jawa",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://127588855415157",
+      "Speed": 0.43
+    },
+    {
+      "Title": "KARTONYONO MEDOT JANJI BKB",
+      "Artist": "BKB JAWA",
+      "Genre": "Breakbeat Jawa",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://109980244407481",
+      "Speed": 0.43
+    },
+    {
+      "Title": "KISINAN 1 BKB",
+      "Artist": "BKB JAWA",
+      "Genre": "Breakbeat Jawa",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://98343517119754",
+      "Speed": 0.43
+    },
+    {
+      "Title": "KISINAN 2 BKB",
+      "Artist": "BKB JAWA",
+      "Genre": "Breakbeat Jawa",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://100475974853926",
+      "Speed": 0.43
+    },
+    {
+      "Title": "LOS DOL BKB",
+      "Artist": "BKB JAWA",
+      "Genre": "Breakbeat Jawa",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://70634840924230",
+      "Speed": 0.43
+    },
+    {
+      "Title": "SINARENGAN BKB",
+      "Artist": "BKB JAWA",
+      "Genre": "Breakbeat Jawa",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://85873137579710",
+      "Speed": 0.43
+    },
+    {
+      "Title": "WIRANG BKB",
+      "Artist": "BKB JAWA",
+      "Genre": "Breakbeat Jawa",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://113376748567805",
+      "Speed": 0.43
+    },
+    {
+      "Title": "CUNDAMANI BKB",
+      "Artist": "BKB JAWA",
+      "Genre": "Breakbeat Jawa",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://110905474756036",
+      "Speed": 0.43
+    },
+    {
+      "Title": "NI DE DA AN BKB",
+      "Artist": "BKB CINA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://108810383416507",
+      "Speed": 0.43
+    },
+    {
+      "Title": "JI SHI BEN BKB",
+      "Artist": "BKB CINA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://131036501248116",
+      "Speed": 0.43
+    },
+    {
+      "Title": "TIAO LOU JI BKB",
+      "Artist": "BKB CINA",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://114351905659470",
+      "Speed": 0.43
+    },
+    {
+      "Title": "CALABRIA INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://89359913631179",
+      "Speed": 0.43
+    },
+    {
+      "Title": "VOID × SAWADIKA — HBRP X LISA",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://77936330011537",
+      "Speed": 0.43
+    },
+    {
+      "Title": "VOODOO INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://90574057388406",
+      "Speed": 0.43
+    },
+    {
+      "Title": "SHINE OVER ME INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://129194308079972",
+      "Speed": 0.43
+    },
+    {
+      "Title": "LISA - SAWADIKA INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://94266632542866",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BAD BOYS INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://94745747424772",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BANG JONO INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://132338683620289",
+      "Speed": 0.43
+    },
+    {
+      "Title": "UPDOWN INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://85991609009047",
+      "Speed": 0.43
+    },
+    {
+      "Title": "NAUGHTY GIRL INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://95390562237481",
+      "Speed": 0.43
+    },
+    {
+      "Title": "KEIZERS MIX 1 INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://88126488809321",
+      "Speed": 0.43
+    },
+    {
+      "Title": "FAVORITE GIRL INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://138445956659087",
+      "Speed": 0.43
+    },
+    {
+      "Title": "LISA - SAWADIKA",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://92334848489453",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DEEP IN LOVE INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://85016994736824",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BAD LIAR INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://102675064470249",
+      "Speed": 0.43
+    },
+    {
+      "Title": "YELLOW CLAW - DEEP INSIDE INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://106801884356695",
+      "Speed": 0.43
+    },
+    {
+      "Title": "WHERE HAVE YOU BEEN VS SATISFACTION INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://133252581318410",
+      "Speed": 0.43
+    },
+    {
+      "Title": "SAM SMITH - UNHOLY INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://101407408346522",
+      "Speed": 0.43
+    },
+    {
+      "Title": "CALVIN HARRIS - SUMMER INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://125403668582536",
+      "Speed": 0.43
+    },
+    {
+      "Title": "WATCHOUT INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://90326412631394",
+      "Speed": 0.43
+    },
+    {
+      "Title": "JANGAN CALLING",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://88210402077056",
+      "Speed": 0.43
+    },
+    {
+      "Title": "IF U WANNA PLAY",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://85052017820922",
+      "Speed": 0.43
+    },
+    {
+      "Title": "POPPIN IN THE CLUB INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://116137352467171",
+      "Speed": 0.43
+    },
+    {
+      "Title": "RUN THE LOVE PARADE INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://117166696469483",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BRONDONG TUA INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://88285750073324",
+      "Speed": 0.43
+    },
+    {
+      "Title": "POP DAT INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://119207954036279",
+      "Speed": 0.43
+    },
+    {
+      "Title": "PUMP IT UP X BABY INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://77046232287030",
+      "Speed": 0.43
+    },
+    {
+      "Title": "ALLO K3BI BKB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://78028147325302",
+      "Speed": 0.43
+    },
+    {
+      "Title": "KISS KISS BANG X WHOOPSIE BKB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://75934574816977",
+      "Speed": 0.43
+    },
+    {
+      "Title": "1234",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://93491738114563",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BAD",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://73993713097070",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BARUDAK PHONK",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://102497364282967",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DANZA KUDURO",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://119540548483100",
+      "Speed": 0.43
+    },
+    {
+      "Title": "YOUNG, WILD & FREE",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://84305120303544",
+      "Speed": 0.43
+    },
+    {
+      "Title": "IN THE NAME OF LOVE INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://111332505333909",
+      "Speed": 0.43
+    },
+    {
+      "Title": "AVICII - THE NIGHT INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://82168106250126",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BARUDAK BLOODLINE INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://98631225709561",
+      "Speed": 0.43
+    },
+    {
+      "Title": "AVICI - LEVELS INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://112756288985493",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MAMA PAPA LARANG INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://134579208795009",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BLACKPINK - JUMP INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://92179781723055",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DIE ON THIS HILL INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://103982284662659",
+      "Speed": 0.43
+    },
+    {
+      "Title": "EN DEN DINO INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://112211565578657",
+      "Speed": 0.43
+    },
+    {
+      "Title": "FOLDED EEE AAA INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://103453993205562",
       "Speed": 1.0
     },
     {
-      "Title": "COSELL KAU TERCIPTA BUKAN UNTUKKU REGGAE",
-      "Artist": "Cosell",
-      "Genre": "Reggae",
-      "ImageId": "",
-      "SoundId": "rbxassetid://139566986504307",
+      "Title": "MIAMI MOMY INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://87900400692870",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MY NECK MY BACK INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://117447648874941",
+      "Speed": 0.43
+    },
+    {
+      "Title": "NO NA INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://99116699463965",
       "Speed": 1.0
     },
     {
-      "Title": "COSELL HARUSNYA AKU REGGAE",
-      "Artist": "Cosell",
-      "Genre": "Reggae",
-      "ImageId": "",
-      "SoundId": "rbxassetid://110903106195729",
+      "Title": "STAY HIGH INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://95305769023166",
+      "Speed": 0.43
+    },
+    {
+      "Title": "STEPHANIE INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://86965265904549",
+      "Speed": 0.43
+    },
+    {
+      "Title": "TAY THE NIGHT INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://115601717339114",
+      "Speed": 0.43
+    },
+    {
+      "Title": "TEQUILA INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://133184583009726",
       "Speed": 1.0
+    },
+    {
+      "Title": "TIMLESS BOUNCE INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://136899620870085",
+      "Speed": 0.43
+    },
+    {
+      "Title": "WAKA WAKA INDB",
+      "Artist": "INDOBOUNCE",
+      "Genre": "IndoBounce",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://117094647795968",
+      "Speed": 0.43
+    },
+    {
+      "Title": "TEMAN TAPI MESRA BB",
+      "Artist": "BASSLINE BOUNCE",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://70577609792901",
+      "Speed": 0.43
+    },
+    {
+      "Title": "GAUN MERAH BB",
+      "Artist": "BASSLINE BOUNCE",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://89232092456990",
+      "Speed": 0.43
+    },
+    {
+      "Title": "ASSASIN X TROMPET BB",
+      "Artist": "BASSLINE BOUNCE",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://126630769813509",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MIRACLES X RIVER FLOWS IN YOU BB",
+      "Artist": "BASSLINE BOUNCE",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://82038509820271",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MENUNGGU X RUTINITAS RANDONG BB",
+      "Artist": "BASSLINE BOUNCE",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://83885763397683",
+      "Speed": 0.43
+    },
+    {
+      "Title": "CARAMBA X BBHC BB",
+      "Artist": "BASSLINE BOUNCE",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://81896064770879",
+      "Speed": 0.43
+    },
+    {
+      "Title": "AFTER HOURS BB",
+      "Artist": "BASSLINE BOUNCE",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://76348179664650",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MILLION BB STARS",
+      "Artist": "BASSLINE BOUNCE",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://86959640930443",
+      "Speed": 0.43
+    },
+    {
+      "Title": "FROM THE STARS BB",
+      "Artist": "BASSLINE BOUNCE",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://133518394983372",
+      "Speed": 0.43
+    },
+    {
+      "Title": "GOD IS A GIRL BB",
+      "Artist": "BASSLINE BOUNCE",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://136526804867382",
+      "Speed": 0.43
+    },
+    {
+      "Title": "PENYANGKALAN BB",
+      "Artist": "BASSLINE BOUNCE",
+      "Genre": "Breakbeat",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://114886852086183",
+      "Speed": 0.43
+    },
+    {
+      "Title": "JANG GANGGU",
+      "Artist": "THAILAND EDIT",
+      "Genre": "Thai Remix",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://70756435998824",
+      "Speed": 0.43
+    },
+    {
+      "Title": "ITALIANA",
+      "Artist": "THAILAND EDIT",
+      "Genre": "Thai Remix",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://106534453795504",
+      "Speed": 0.43
+    },
+    {
+      "Title": "TERNYATA ABU-ABU",
+      "Artist": "THAILAND EDIT",
+      "Genre": "Thai Remix",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://135764564000729",
+      "Speed": 0.43
+    },
+    {
+      "Title": "GAK PAKE LAMA THAI EDIT",
+      "Artist": "THAILAND EDIT",
+      "Genre": "Thai Remix",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://86311338639399",
+      "Speed": 0.43
+    },
+    {
+      "Title": "THAILAND REMIX - BOOK REMIX",
+      "Artist": "THAILAND EDIT",
+      "Genre": "Thai Remix",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://109766693988400",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DJ TEMAN TAPI SELINGKUHAN BABAD BABAD",
+      "Artist": "THAILAND EDIT",
+      "Genre": "Thai Remix",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://105519738605137",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DANCE FLOOR THAI EDIT",
+      "Artist": "THAILAND EDIT",
+      "Genre": "Thai Remix",
+      "ImageId": "rbxassetid://109471366544125",
+      "SoundId": "rbxassetid://124820889102604",
+      "Speed": 0.43
     }
   ]
 }
