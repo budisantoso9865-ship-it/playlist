@@ -1,9 +1,73 @@
 {
   "Songs": [
     {
+      "Title": "MbakBillie",
+      "Artist": "",
+      "Genre": "NEW SONG",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://113823647622669",
+      "Speed": 0.43
+    },
+    {
+      "Title": "Beautiful",
+      "Artist": "",
+      "Genre": "BKB",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://116410787674332",
+      "Speed": 0.43
+    },
+    {
+      "Title": "BARANG ANTIK",
+      "Artist": "",
+      "Genre": "NEW SONG",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://138825654045534",
+      "Speed": 0.43
+    },
+    {
+      "Title": "CINDERELLA X TALKING TO THE MOON BKB",
+      "Artist": "",
+      "Genre": "BKB",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://75874682474916",
+      "Speed": 0.43
+    },
+    {
+      "Title": "DJ TEH HIJAUTULUS",
+      "Artist": "",
+      "Genre": "NEW SONG",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://75905008329656",
+      "Speed": 0.43
+    },
+    {
+      "Title": "TOOSWEET",
+      "Artist": "",
+      "Genre": "NEW SONG",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://123189423993137",
+      "Speed": 0.43
+    },
+    {
+      "Title": "LOVE STORY BKB",
+      "Artist": "",
+      "Genre": "BKB",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://82220892259863",
+      "Speed": 0.43
+    },
+    {
+      "Title": "MAMA CITA",
+      "Artist": "",
+      "Genre": "NEW SONG",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://97717382186643",
+      "Speed": 0.43
+    }
+    {
       "Title": "You Loved Me BKB",
       "Artist": "",
-      "Genre": "",
+      "Genre": "BKB",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://95731859386207",
       "Speed": 0.43
@@ -11,7 +75,7 @@
     {
       "Title": "DJ MAROON 5 - ANIMALS BBHC",
       "Artist": "",
-      "Genre": "",
+      "Genre": "BKB",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://102100225645800",
       "Speed": 0.43
@@ -19,7 +83,7 @@
     {
       "Title": "Livin' la vida loca X The middle (ADITYA MATARA)",
       "Artist": "",
-      "Genre": "",
+      "Genre": "BKB",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://83801671720699",
       "Speed": 0.43
@@ -27,31 +91,31 @@
     {
       "Title": "LET ME LOVE YOU X GATA ONLY",
       "Artist": "",
-      "Genre": "",
+      "Genre": "BKB",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://123628540231146",
       "Speed": 0.43
     },
     {
-      "Title": "kutukan mantan (lyrics)_cartier",
+      "Title": "kutukan Mantan",
       "Artist": "",
-      "Genre": "",
+      "Genre": "BKB",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://111903187222008",
       "Speed": 0.43
     },
     {
-      "Title": "ASTAGABERCANDAGSDxJDMSYNDICATEBREAKBEAT_1037252281",
+      "Title": "ASTAGABERCANDAGSDxJDMSYNDICATEBREAKBEAT",
       "Artist": "",
-      "Genre": "",
+      "Genre": "BKB",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://",
       "Speed": 0.43
     },
     {
-      "Title": "DJ PENGEN GITU GITUAN ! BREAKBEAT INDO FULL BASS 2",
+      "Title": "DJ PENGEN GITU GITUAN",
       "Artist": "",
-      "Genre": "",
+      "Genre": "BKB",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://",
       "Speed": 0.43
@@ -59,23 +123,15 @@
     {
       "Title": "DJ_EGO_WONG_TUO",
       "Artist": "",
-      "Genre": "",
+      "Genre": "JAWA",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://72807220949351",
       "Speed": 0.43
     },
     {
-      "Title": "Audio",
-      "Artist": "",
-      "Genre": "",
-      "ImageId": "rbxassetid://114009590930813",
-      "SoundId": "rbxassetid://1797131853007",
-      "Speed": 1
-    },
-    {
       "Title": "DJ KLEBUS",
       "Artist": "",
-      "Genre": "",
+      "Genre": "JAWA",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://127413724863129",
       "Speed": 1
@@ -83,7 +139,7 @@
     {
       "Title": "DJ AKHIRE LUNGO",
       "Artist": "",
-      "Genre": "",
+      "Genre": "JAWA",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://131592288836824",
       "Speed": 1
@@ -91,7 +147,7 @@
     {
       "Title": "GREATEXPECTATIONBB",
       "Artist": "",
-      "Genre": "",
+      "Genre": "BB",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://93278728038658",
       "Speed": 0.43
@@ -99,23 +155,15 @@
     {
       "Title": "Negoro Angin -",
       "Artist": "",
-      "Genre": "",
+      "Genre": "JAWA",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://95109833918082",
       "Speed": 1
     },
     {
-      "Title": "ASTAGABERCANDAGSDxJDMSYNDICATEBREAKBEAT",
-      "Artist": "",
-      "Genre": "",
-      "ImageId": "rbxassetid://114009590930813",
-      "SoundId": "rbxassetid://73192661195840",
-      "Speed": 0.43
-    },
-    {
       "Title": "DJ_RASAH_DADI_PELANGI",
       "Artist": "",
-      "Genre": "",
+      "Genre": "JAWA",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://135159138597185",
       "Speed": 1
@@ -123,7 +171,7 @@
     {
       "Title": "FUNKOT - DJ Proyek Gede",
       "Artist": "",
-      "Genre": "",
+      "Genre": "FUNKOT",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://116935148543329",
       "Speed": 0.43
