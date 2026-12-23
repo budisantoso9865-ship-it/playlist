@@ -1,724 +1,133 @@
 {
   "Songs": [
     {
-      "Title": "GREAT EXPECTATION BB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://91421344887225",
-      "Speed": 0.43
-    },
-    {
-      "Title": "PARADISE BLB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://136107600278988",
-      "Speed": 0.43
-    },
-    {
-      "Title": "ARE YOU WITH ME BB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://122582793902073",
-      "Speed": 0.43
-    },
-    {
-      "Title": "SELAMAT MALAM DUNIA BB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://83333183690446",
-      "Speed": 0.43
-    },
-    {
-      "Title": "JHO - BY YOUR SIDE BB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://110045669830376",
-      "Speed": 0.43
-    },
-    {
-      "Title": "LIVIN' LA VIDA LOCA X THE MIDDLE BB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://128386533256094",
-      "Speed": 0.43
-    },
-    {
-      "Title": "BEAUTY AND A BEAT BB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://100242582774316",
-      "Speed": 0.43
-    },
-    {
-      "Title": "JANDA BODONG BB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://91699051113507",
-      "Speed": 0.43
-    },
-    {
-      "Title": "SANAM BBHC",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://123413989808546",
-      "Speed": 0.43
-    },
-    {
-      "Title": "TERI MERI BBHC",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://95822805125035",
+      "Title": "You Loved Me BKB",
+      "Artist": "",
+      "Genre": "",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://95731859386207",
       "Speed": 0.43
     },
     {
       "Title": "DJ MAROON 5 - ANIMALS BBHC",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://116810711370074",
+      "Artist": "",
+      "Genre": "",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://102100225645800",
       "Speed": 0.43
     },
     {
-      "Title": "IS IT YOU X FALLS X BE AS ONE BKB STADIUM",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://72899324552311",
+      "Title": "Livin' la vida loca X The middle (ADITYA MATARA)",
+      "Artist": "",
+      "Genre": "",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://83801671720699",
       "Speed": 0.43
     },
     {
-      "Title": "YOU LOVED ME BKB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://80143524561569",
+      "Title": "LET ME LOVE YOU X GATA ONLY",
+      "Artist": "",
+      "Genre": "",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://123628540231146",
       "Speed": 0.43
     },
     {
-      "Title": "FREAKS TIME BKB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://138151474775532",
+      "Title": "kutukan mantan (lyrics)_cartier",
+      "Artist": "",
+      "Genre": "",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://111903187222008",
       "Speed": 0.43
     },
     {
-      "Title": "TRYING TOO HARD BKB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://81033705559039",
+      "Title": "ASTAGABERCANDAGSDxJDMSYNDICATEBREAKBEAT_1037252281",
+      "Artist": "",
+      "Genre": "",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://",
       "Speed": 0.43
     },
     {
-      "Title": "STILL LOVING YOU BKB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://106711312185206",
+      "Title": "DJ PENGEN GITU GITUAN ! BREAKBEAT INDO FULL BASS 2",
+      "Artist": "",
+      "Genre": "",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://",
       "Speed": 0.43
     },
     {
-      "Title": "DON'T LET ME DOWN BKB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://93322208543319",
+      "Title": "DJ_EGO_WONG_TUO",
+      "Artist": "",
+      "Genre": "",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://72807220949351",
       "Speed": 0.43
     },
     {
-      "Title": "TRAINING SEASON BKB TURBO X BLB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://124727535692588",
-      "Speed": 0.43
-    },
-    {
-      "Title": "TERPUKAU BKB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://122684167364652",
-      "Speed": 0.43
-    },
-    {
-      "Title": "MENGENANGMU BKB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://116405126978637",
-      "Speed": 0.43
-    },
-    {
-      "Title": "MASIH MENCINTAINYA BKB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://95749236162733",
-      "Speed": 0.43
-    },
-    {
-      "Title": "AKU BUKAN UNTUKMU BKB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://115679993710363",
-      "Speed": 0.43
-    },
-    {
-      "Title": "DIA MASA LALUMU BKB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://117408513982182",
-      "Speed": 0.43
-    },
-    {
-      "Title": "BOHONGI HATI BKB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://75394977753151",
-      "Speed": 0.43
-    },
-    {
-      "Title": "TERTAWAN HATI BKB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://90909815181474",
-      "Speed": 0.43
-    },
-    {
-      "Title": "LAKSANA SURGAKU BKB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://127158662307726",
-      "Speed": 0.43
-    },
-    {
-      "Title": "CUMA TEMEN BKB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://83215780117678",
-      "Speed": 0.43
-    },
-    {
-      "Title": "CINTA TERLARANG BKB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://99073411067334",
-      "Speed": 0.43
-    },
-    {
-      "Title": "CINTAKU ISTIMEWA BKB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://133728212986450",
-      "Speed": 0.43
-    },
-    {
-      "Title": "PUT EM UP INDB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://122635508747697",
-      "Speed": 0.43
-    },
-    {
-      "Title": "ANDALUCIA INDB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://135727421989557",
-      "Speed": 0.43
-    },
-    {
-      "Title": "PACKAGE COLLECTIVE INDB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://96567024033871",
-      "Speed": 0.43
-    },
-    {
-      "Title": "YOU'LL BE IN MY HEART INDB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://115117846724314",
-      "Speed": 0.43
-    },
-    {
-      "Title": "WHISNU SANTIKA - ALRIGHT INDB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://78761350691682",
-      "Speed": 0.43
-    },
-    {
-      "Title": "MILKSHAKE INDB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://87885792021480",
-      "Speed": 0.43
-    },
-    {
-      "Title": "MIBOSO INDB",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://91422116412127",
-      "Speed": 0.43
-    },
-    {
-      "Title": "CHARGER BAILE",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://113850666269502",
-      "Speed": 0.43
-    },
-    {
-      "Title": "NEW THANG THAI REMIX",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://123462690404562",
-      "Speed": 0.43
-    },
-    {
-      "Title": "SECONDHAND",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://105339071054232",
-      "Speed": 0.43
-    },
-    {
-      "Title": "CI JIU MEN HUI YI",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://112402610691494",
-      "Speed": 0.43
-    },
-    {
-      "Title": "BTS - SWIM",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://78006220602093",
-      "Speed": 0.43
-    },
-    {
-      "Title": "SABI & MIA BOYKA - BARE MINIMUM",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://73515329265222",
-      "Speed": 0.43
-    },
-    {
-      "Title": "COM CABELO LOIRINHO",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://103839063594205",
-      "Speed": 0.43
-    },
-    {
-      "Title": "YOUNGOHM",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://105275998868713",
-      "Speed": 0.43
-    },
-    {
-      "Title": "NAMOY BUDAYA - NINA",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://70444579083582",
-      "Speed": 0.43
-    },
-    {
-      "Title": "UNIQE - GLAMOUR",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://123721389113925",
-      "Speed": 0.43
-    },
-    {
-      "Title": "JEALOUSY — KAKALIKA",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://82903662436572",
-      "Speed": 0.43
-    },
-    {
-      "Title": "DANCE PE CHANCE X TUJH MEIN",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://128668456057478",
-      "Speed": 0.43
-    },
-    {
-      "Title": "FLOYYMENOR, ANITTA, OZUNA - GATA ONLY",
-      "Artist": "NEW SONG",
-      "Genre": "NEW SONG",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://112966382193362",
-      "Speed": 0.43
-    },
-    {
-      "Title": "AKU MAMA MUDA",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://94972800608177",
-      "Speed": 0.43
-    },
-    {
-      "Title": "CENTRAL CEE - LOADING",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://92129826126536",
-      "Speed": 0.43
-    },
-    {
-      "Title": "K3BI - DOA",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://136776365006133",
-      "Speed": 0.43
-    },
-    {
-      "Title": "KISSES BACK",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://105026439050295",
-      "Speed": 0.43
-    },
-    {
-      "Title": "MIKE EMILIO & JAMES WILSON - HOSIER LANE",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://115186703283685",
-      "Speed": 0.43
-    },
-    {
-      "Title": "NEMZZZ - EVICTED",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://122758227698806",
-      "Speed": 0.43
-    },
-    {
-      "Title": "TEH HIJAU EDIT",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://127901129531876",
-      "Speed": 0.43
-    },
-    {
-      "Title": "TEK PALAT - TOMPEL IND",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://84899542561655",
-      "Speed": 0.43
-    },
-    {
-      "Title": "TIARA LINGGAR \"TETEG ATI\"",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://134764834132315",
-      "Speed": 0.43
-    },
-    {
-      "Title": "MBAK BILLIE",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://108535886738077",
-      "Speed": 0.43
-    },
-    {
-      "Title": "MAMA CITA",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://132402414967413",
-      "Speed": 0.43
-    },
-    {
-      "Title": "UN VERANO EN NUEVA YORK",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://92797746816509",
-      "Speed": 0.43
-    },
-    {
-      "Title": "BOPE",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://76217462540433",
-      "Speed": 0.43
-    },
-    {
-      "Title": "SHE GOES BY",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://94134395184613",
-      "Speed": 0.43
-    },
-    {
-      "Title": "BAILE TIMUR",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://132767665434928",
-      "Speed": 0.43
-    },
-    {
-      "Title": "SIX SEVEN",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://132174976024021",
-      "Speed": 0.43
-    },
-    {
-      "Title": "EMANG NYA SITU SIAPA",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://92638721115578",
-      "Speed": 0.43
-    },
-    {
-      "Title": "ANJAY",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://100489538229025",
-      "Speed": 0.43
-    },
-    {
-      "Title": "ROSES - TRIUM NOCTIS",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://92441143481513",
-      "Speed": 0.43
-    },
-    {
-      "Title": "5 AM",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://86063163522880",
+      "Title": "Audio",
+      "Artist": "",
+      "Genre": "",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://1797131853007",
       "Speed": 1
     },
     {
-      "Title": "BARANG ANTIK NIH BERKELAS",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://89918836790712",
-      "Speed": 0.43
-    },
-    {
-      "Title": "BEGGIN'",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://84139346438327",
-      "Speed": 0.43
-    },
-    {
-      "Title": "BLACK EYED PEAS - SHAKE YA BOOM BOOM",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://91607855521002",
-      "Speed": 0.43
-    },
-    {
-      "Title": "BOYFRIENDS",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://133154434188244",
+      "Title": "DJ KLEBUS",
+      "Artist": "",
+      "Genre": "",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://127413724863129",
       "Speed": 1
     },
     {
-      "Title": "BRUNO MARS - I JUST MIGHT",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://77743064601109",
-      "Speed": 0.43
-    },
-    {
-      "Title": "BTS “2.0”",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://108169569470637",
-      "Speed": 0.43
-    },
-    {
-      "Title": "CHASE ATLANTIC - HEAVEN AND BACK",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://87781267421876",
-      "Speed": 0.43
-    },
-    {
-      "Title": "CHRIS BROWN - FT. TYGA X LIL WAYNE - LOYAL",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://91392438763587",
-      "Speed": 0.43
-    },
-    {
-      "Title": "COSELL - WE CALL IT THE SOUTH SIDE",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://127110662965684",
+      "Title": "DJ AKHIRE LUNGO",
+      "Artist": "",
+      "Genre": "",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://131592288836824",
       "Speed": 1
     },
     {
-      "Title": "DRAKE - GOD'S PLAN",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://107808578332844",
+      "Title": "GREATEXPECTATIONBB",
+      "Artist": "",
+      "Genre": "",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://93278728038658",
       "Speed": 0.43
     },
     {
-      "Title": "HOW DEEP IS YOUR LOVE OR",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://127419448095992",
+      "Title": "Negoro Angin -",
+      "Artist": "",
+      "Genre": "",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://95109833918082",
+      "Speed": 1
+    },
+    {
+      "Title": "ASTAGABERCANDAGSDxJDMSYNDICATEBREAKBEAT",
+      "Artist": "",
+      "Genre": "",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://73192661195840",
       "Speed": 0.43
     },
     {
-      "Title": "JAE.T - HOLIDAY",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://83907538175171",
-      "Speed": 0.43
+      "Title": "DJ_RASAH_DADI_PELANGI",
+      "Artist": "",
+      "Genre": "",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://135159138597185",
+      "Speed": 1
     },
     {
-      "Title": "JUSTIN BIEBER - HOLY",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://104222302416878",
-      "Speed": 0.43
-    },
-    {
-      "Title": "JUSTINE SKYE FT. TYGA - COLLIDE",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://80906718928181",
-      "Speed": 0.43
-    },
-    {
-      "Title": "KEHLANI - AFTER HOURS",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://90567042685052",
-      "Speed": 0.43
-    },
-    {
-      "Title": "KID INK - THAT'S ON YOU",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://105141399596090",
-      "Speed": 0.43
-    },
-    {
-      "Title": "LOTUS",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://127236350383610",
-      "Speed": 0.43
-    },
-    {
-      "Title": "SHE'S FROM LONDON",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://138418137881782",
-      "Speed": 0.43
-    },
-    {
-      "Title": "SZA - BMF",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://135676228631507",
-      "Speed": 0.43
-    },
-    {
-      "Title": "SZA - CRYBABY",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://135408382444937",
-      "Speed": 0.43
-    },
-    {
-      "Title": "TAYNA - SI AI",
-      "Artist": "MUSIC 1",
-      "Genre": "MUSIC 1",
-      "ImageId": "rbxassetid://109471366544125",
-      "SoundId": "rbxassetid://117969296812772",
+      "Title": "FUNKOT - DJ Proyek Gede",
+      "Artist": "",
+      "Genre": "",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://116935148543329",
       "Speed": 0.43
     }
   ]
 }
+
