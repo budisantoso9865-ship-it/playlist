@@ -1,5 +1,13 @@
 {
   "Songs": [
+     {
+      "Title": "DJ SEBATAS FRIENDLY",
+      "Artist": "Cosell",
+      "Genre": "NEW SONG",
+      "ImageId": "rbxassetid://114009590930813",
+      "SoundId": "rbxassetid://105315919975112",
+      "Speed": 1
+    },
     {
       "Title": "Cosell - 5 AM",
       "Artist": "Cosell",
