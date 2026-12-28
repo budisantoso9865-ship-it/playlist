@@ -17,12 +17,12 @@
       "Speed": 1
     },
     {
-      "Title": "1",
+      "Title": "DJ SAYANG",
       "Artist": "",
       "Genre": "NEW SONG",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://110923261964395",
-      "Speed": 1
+      "Speed": 0.43
     },
     {
       "Title": "DJ OPLOSAN",
@@ -38,15 +38,7 @@
       "Genre": "HIPHOP JAWA",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://72266146685073",
-      "Speed": 1
-    },
-    {
-      "Title": "Afro_House_Arabic_2026_Deep_Desert_Night_Vibes_ale",
-      "Artist": "",
-      "Genre": "AFRO HOUSE",
-      "ImageId": "rbxassetid://114009590930813",
-      "SoundId": "rbxassetid://116713693182492",
-      "Speed": 1
+      "Speed": 0.43
     },
     {
       "Title": "DJ ALL IN FOR YOU ORI",
@@ -57,12 +49,12 @@
       "Speed": 1
     },
     {
-      "Title": "DJ KICAU MANIA KOMPRES",
+      "Title": "DJ KICAU MANIA",
       "Artist": "",
       "Genre": "DJ",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://131977813754624",
-      "Speed": 1
+      "Speed": 0.43
     },
     {
       "Title": "THAI TRESNO X KISINAN 2",
@@ -70,15 +62,7 @@
       "Genre": "THAI",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://108980399862482",
-      "Speed": 1
-    },
-    {
-      "Title": "HIPDUT PELANGGARAN",
-      "Artist": "",
-      "Genre": "HIPDUT",
-      "ImageId": "rbxassetid://114009590930813",
-      "SoundId": "rbxassetid://136279149584893",
-      "Speed": 1
+      "Speed": 0.43
     },
     {
       "Title": "NDX TRESNO TEKAN MATI",
@@ -86,7 +70,7 @@
       "Genre": "JAWA",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://75099622473459",
-      "Speed": 1
+      "Speed": 0.43
     },
     {
       "Title": "HIPDUT LOSDOL",
@@ -94,7 +78,7 @@
       "Genre": "HIPDUT",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://102461283227121",
-      "Speed": 1
+      "Speed": 0.43
     },
     {
       "Title": "BKB NRESNANI",
@@ -102,7 +86,7 @@
       "Genre": "BKB",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://124198591331245",
-      "Speed": 1
+      "Speed": 0.43
     },
     {
       "Title": "THAI RAISO NGAPUSI 2",
@@ -110,15 +94,7 @@
       "Genre": "THAI",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://88618718903637",
-      "Speed": 1
-    },
-    {
-      "Title": "nresnani",
-      "Artist": "",
-      "Genre": "JAWA",
-      "ImageId": "rbxassetid://114009590930813",
-      "SoundId": "rbxassetid://120307735039957",
-      "Speed": 1
+      "Speed": 0.43
     },
     {
       "Title": "BKB NEMEN",
@@ -126,7 +102,7 @@
       "Genre": "BKB",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://133881142284353",
-      "Speed": 1
+      "Speed": 0.43
     },
     {
       "Title": "BKB RAISO NGAPUSI 2",
@@ -174,15 +150,7 @@
       "Genre": "JAWA",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://98038204502465",
-      "Speed": 1
-    },
-    {
-      "Title": "Elissa_-_Ayami_Bik_Faruk_Khaledi_Arabic_Afro_House",
-      "Artist": "Elissa",
-      "Genre": "AFRO HOUSE",
-      "ImageId": "rbxassetid://114009590930813",
-      "SoundId": "rbxassetid://124110582493538",
-      "Speed": 1
+      "Speed": 0.43
     },
     {
       "Title": "DJ SATRU",
@@ -193,14 +161,6 @@
       "Speed": 1
     },
     {
-      "Title": "THOLA_AL_BADRU_-_SABYAN_alectra_Alectra_0.50x",
-      "Artist": "Nissa Sabyan",
-      "Genre": "SHOLAWAT",
-      "ImageId": "rbxassetid://114009590930813",
-      "SoundId": "rbxassetid://79733037498086",
-      "Speed": 0.43
-    },
-    {
       "Title": "DJ AKU TENANG",
       "Artist": "",
       "Genre": "DJ",
@@ -209,19 +169,11 @@
       "Speed": 1
     },
     {
-      "Title": "THAI KEPOLEN",
+      "Title": "KIMCIL KEPOLEN",
       "Artist": "",
       "Genre": "THAI",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://127753954593847",
-      "Speed": 1
-    },
-    {
-      "Title": "MAN_ANA_-_SABYAN_alectra_Alectra_0.50x",
-      "Artist": "Nissa Sabyan",
-      "Genre": "SHOLAWAT",
-      "ImageId": "rbxassetid://114009590930813",
-      "SoundId": "rbxassetid://132615748004715",
       "Speed": 0.43
     },
     {
@@ -230,7 +182,7 @@
       "Genre": "THAI",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://140736367078866",
-      "Speed": 1
+      "Speed": 0.43
     },
     {
       "Title": "BKB  KISINAN 1",
@@ -238,14 +190,6 @@
       "Genre": "BKB",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://76053076337186",
-      "Speed": 1
-    },
-    {
-      "Title": "Ya_Jamalu_by_nisa_sabyan_alectra_Alectra_0.50x",
-      "Artist": "Nissa Sabyan",
-      "Genre": "SHOLAWAT",
-      "ImageId": "rbxassetid://114009590930813",
-      "SoundId": "rbxassetid://71896785039064",
       "Speed": 0.43
     },
     {
@@ -262,38 +206,14 @@
       "Genre": "BKB",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://88842061496397",
-      "Speed": 1
-    },
-    {
-      "Title": "AL_HIJROTU_-_NISSA_SABYAN_Alectra_0.50x",
-      "Artist": "Nissa Sabyan",
-      "Genre": "SHOLAWAT",
-      "ImageId": "rbxassetid://114009590930813",
-      "SoundId": "rbxassetid://129100318251977",
       "Speed": 0.43
     },
     {
-      "Title": "2",
+      "Title": "SIKEP",
       "Artist": "",
-      "Genre": "NEW SONG",
+      "Genre": "JAWA",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://96095841079789",
-      "Speed": 1
-    },
-    {
-      "Title": "NABI_PUTRA_ABDULLAH_SHOLAWAT_-_NISSA_SABYAN_alectr",
-      "Artist": "Nissa Sabyan",
-      "Genre": "SHOLAWAT",
-      "ImageId": "rbxassetid://114009590930813",
-      "SoundId": "rbxassetid://121586347609574",
-      "Speed": 0.43
-    },
-    {
-      "Title": "THAI DEMI KOWE",
-      "Artist": "",
-      "Genre": "THAI",
-      "ImageId": "rbxassetid://114009590930813",
-      "SoundId": "rbxassetid://70505529867970",
       "Speed": 1
     },
     {
@@ -302,23 +222,7 @@
       "Genre": "DJ",
       "ImageId": "rbxassetid://114009590930813",
       "SoundId": "rbxassetid://84403446189655",
-      "Speed": 1
-    },
-    {
-      "Title": "NISA_SABYAN_-_SYAIKHONA_-_YA_BADROTIM_MASHUP_alect",
-      "Artist": "Nissa Sabyan",
-      "Genre": "SHOLAWAT",
-      "ImageId": "rbxassetid://114009590930813",
-      "SoundId": "rbxassetid://103733586335509",
       "Speed": 0.43
-    },
-    {
-      "Title": "Asjal_Ruwhi_-_Mohammed_Abdul_Jabbar_Lyrics_Arabic_",
-      "Artist": "Mohammed Abdul Jabbar",
-      "Genre": "SHOLAWAT",
-      "ImageId": "rbxassetid://114009590930813",
-      "SoundId": "rbxassetid://138810275917958",
-      "Speed": 1
     },
     {
       "Title": "DJ REMBULAN",
