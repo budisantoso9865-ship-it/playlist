@@ -1,7 +1,31 @@
 {
   "Songs": [
      {
-      "Title": "DJ SEBATAS FRIENDLY",
+      "Title": "Mary Jane",
+      "Artist": "Mary Jane",
+      "Genre": "90s",
+      "ImageId": "rbxassetid://73091057511628",
+      "SoundId": "rbxassetid://80249348594154",
+      "Speed": 0.43
+    },
+     {
+      "Title": "My boo",
+      "Artist": "Mary Jane",
+      "Genre": "90s",
+      "ImageId": "rbxassetid://73091057511628",
+      "SoundId": "rbxassetid://126813699553074",
+      "Speed": 0.43
+    },
+     {
+      "Title": "it Takes Two",
+      "Artist": "Mary Jane",
+      "Genre": "90s",
+      "ImageId": "rbxassetid://73091057511628",
+      "SoundId": "rbxassetid://80923413928154",
+      "Speed": 0.43
+    },
+    {
+      "Title": "",
       "Artist": "Cosell",
       "Genre": "JAWA",
       "ImageId": "rbxassetid://114009590930813",
