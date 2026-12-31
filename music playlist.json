@@ -1,5 +1,29 @@
 {
   "Songs": [
+  {
+    "Title": "Habis Manis Sepah Dibuang",
+    "Artist": "OPIRIUM",
+    "Genre": "𝗥𝗔𝗣 𝗛𝗜𝗣 𝗛𝗢𝗣 𝗜𝗡𝗗𝗢𝗡𝗘𝗦𝗜𝗔",
+    "ImageId": "rbxassetid://0",
+    "SoundId": "rbxassetid://108199052287022",
+    "Speed": 1
+  },
+  {
+    "Title": "MAWAR BERDURI OPIRIUM",
+    "Artist": "OPIRIUM",
+    "Genre": "𝗥𝗔𝗣 𝗛𝗜𝗣 𝗛𝗢𝗣 𝗜𝗡𝗗𝗢𝗡𝗘𝗦𝗜𝗔",
+    "ImageId": "rbxassetid://0",
+    "SoundId": "rbxassetid://103197315398104",
+    "Speed": 1
+  },
+  {
+    "Title": "KERJA BOS OPIRIUM",
+    "Artist": "OPIRIUM",
+    "Genre": "𝗥𝗔𝗣 𝗛𝗜𝗣 𝗛𝗢𝗣 𝗜𝗡𝗗𝗢𝗡𝗘𝗦𝗜𝗔",
+    "ImageId": "rbxassetid://0",
+    "SoundId": "rbxassetid://86811704298313",
+    "Speed": 1
+  },
      {
       "Title": "Mary Jane",
       "Artist": "Mary Jane",
